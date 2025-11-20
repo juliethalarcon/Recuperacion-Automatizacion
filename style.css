@@ -1,0 +1,193 @@
+
+/* ESTILOS PARA PLAN DE MEJORAMIENTO */
+
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #4CAF50;
+}
+
+.header h1 {
+    color: #2E7D32;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.header .lead {
+    color: #4CAF50;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+.student-info {
+    background: #e8f5e8;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #4CAF50;
+    margin-top: 20px;
+}
+
+.student-info h3 {
+    color: #2E7D32;
+    margin-bottom: 15px;
+}
+
+/* Secciones */
+.section {
+    margin-bottom: 40px;
+    padding: 25px;
+    border-radius: 10px;
+    background: #f8f9fa;
+    border-left: 5px solid #4CAF50;
+}
+
+.section h2 {
+    color: #2E7D32;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.section h3 {
+    color: #388E3C;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.section h5 {
+    color: #2E7D32;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Video */
+.video-container {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    margin: 20px 0;
+}
+
+.ratio-16x9 {
+    border-radius: 10px;
+}
+
+/* Alertas */
+.alert {
+    border-radius: 10px;
+    border-left: 5px solid;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.alert-success {
+    border-left-color: #4CAF50;
+    background: #d4edda;
+    color: #155724;
+}
+
+.alert-info {
+    border-left-color: #2196F3;
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.alert h5 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Listas */
+ul, ol {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* Código */
+.code-block {
+    background: #2D2D2D;
+    border-radius: 8px;
+    border-left: 5px solid #4CAF50;
+    margin: 15px 0;
+    overflow-x: auto;
+}
+
+.code-block pre {
+    color: #f8f8f2;
+    padding: 20px;
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .section {
+        padding: 20px;
+    }
+    
+    .header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .header .lead {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .section {
+        padding: 15px;
+    }
+    
+    .student-info {
+        padding: 15px;
+    }
+    
+    .alert {
+        padding: 15px;
+    }
+}
